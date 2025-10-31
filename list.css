@@ -1,0 +1,16 @@
+h2{
+    font-family: "Cambria";
+    font-size: large;
+    font-style: revert;
+    text-align: center;
+    color: red;
+    marquee-direction: forward;
+}
+li{
+    background: red;
+    color: #fff;
+    text-align: center;
+    text-decoration: double;
+    marquee: initial;
+
+}
